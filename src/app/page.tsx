@@ -53,23 +53,23 @@ const experience = [
 const certifications = [
   {
     name: "High School Certificate — Glory Academy",
-    file: "certificate-high-school.pdf",
+    file: "MURENZI DAN - CERTIFICATE (1).pdf",
   },
   {
     name: "Freelancer Academy Certificate — ALX Rwanda",
-    file: "certificate-freelancer-academy.pdf",
+    file: null,
   },
   {
     name: "Advanced Artificial Intelligence with Python — MindLuster",
-    file: "certificate-ai-python.pdf",
+    file: "Mindluster_Certificate.pdf",
   },
   {
     name: "Communication Skills — MindLuster",
-    file: "certificate-communication.pdf",
+    file: "Mindluster_Certificate (1).pdf",
   },
   {
     name: "Phase 1, CON VALORES Incubation Program — Incubadora Con Valores",
-    file: "certificate-con-valores.pdf",
+    file: null,
   },
 ];
 
@@ -392,12 +392,14 @@ export default function Home() {
                   <span className="text-primary mr-2">•</span>
                   {cert.name}
                 </span>
-                <button
-                  onClick={() => setSelectedCertificate(cert.file)}
-                  className="text-xs bg-primary text-white px-3 py-1 rounded hover:bg-secondary transition-colors ml-4 whitespace-nowrap"
-                >
-                  View Certificate
-                </button>
+                {cert.file && (
+                  <button
+                    onClick={() => setSelectedCertificate(cert.file)}
+                    className="text-xs bg-primary text-white px-3 py-1 rounded hover:bg-secondary transition-colors ml-4 whitespace-nowrap"
+                  >
+                    View Certificate
+                  </button>
+                )}
               </motion.li>
             ))}
           </ul>
