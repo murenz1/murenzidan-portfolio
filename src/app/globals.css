@@ -28,3 +28,19 @@ body {
   color: var(--foreground);
   font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
 }
+
+.subtle-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(31, 78, 95, 0.05) 1px, transparent 0);
+  background-size: 40px 40px;
+}
+
+.decorative-shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.03;
+  pointer-events: none;
+}
+
+.light-bg-gradient {
+  background: linear-gradient(135deg, #F2F6F7 0%, #E8EFF2 100%);
+}

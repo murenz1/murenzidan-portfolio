@@ -53,23 +53,23 @@ const experience = [
 const certifications = [
   {
     name: "High School Certificate — Glory Academy",
-    file: "MURENZI DAN - CERTIFICATE (1).pdf",
+    file: "certificate-high-school.jpeg",
   },
   {
     name: "Freelancer Academy Certificate — ALX Rwanda",
-    file: null,
+    file: "certificate-freelancer-academy.jpeg" ,
   },
   {
     name: "Advanced Artificial Intelligence with Python — MindLuster",
-    file: "Mindluster_Certificate.pdf",
+    file: "certificate-ai-python.pdf",
   },
   {
     name: "Communication Skills — MindLuster",
-    file: "Mindluster_Certificate (1).pdf",
+    file: "certificate-communication.pdf",
   },
   {
     name: "Phase 1, CON VALORES Incubation Program — Incubadora Con Valores",
-    file: null,
+    file: "certificate-con-valores.pdf",
   },
 ];
 
@@ -95,7 +95,12 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background subtle-pattern relative overflow-hidden">
+      {/* Decorative Background Shapes */}
+      <div className="decorative-shape bg-primary w-96 h-96 -top-48 -right-48 fixed" />
+      <div className="decorative-shape bg-secondary w-80 h-80 top-1/4 -left-40 fixed" />
+      <div className="decorative-shape bg-primary w-64 h-64 bottom-1/4 -right-32 fixed" />
+      
       {/* Navigation */}
       <nav
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
@@ -231,7 +236,7 @@ export default function Home() {
           </motion.div>
           
           <motion.a
-            href="/CV.pdf"
+            href="/Murenzi_Dan_CV.pdf"
             className="inline-block bg-primary text-white px-6 py-3 rounded hover:bg-secondary transition-colors"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -243,7 +248,7 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 bg-light-bg">
+      <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 light-bg-gradient">
         <motion.div
           className="max-w-4xl mx-auto"
           {...fadeInUp}
@@ -286,7 +291,7 @@ export default function Home() {
       </section>
 
       {/* Projects Section */}
-      <section id="projects" className="py-20 px-4 sm:px-6 lg:px-8 bg-light-bg">
+      <section id="projects" className="py-20 px-4 sm:px-6 lg:px-8 light-bg-gradient">
         <motion.div
           className="max-w-4xl mx-auto"
           {...fadeInUp}
@@ -353,7 +358,7 @@ export default function Home() {
       </section>
 
       {/* Education Section */}
-      <section id="education" className="py-20 px-4 sm:px-6 lg:px-8 bg-light-bg">
+      <section id="education" className="py-20 px-4 sm:px-6 lg:px-8 light-bg-gradient">
         <motion.div
           className="max-w-4xl mx-auto"
           {...fadeInUp}
@@ -407,7 +412,7 @@ export default function Home() {
       </section>
 
       {/* Languages Section */}
-      <section id="languages" className="py-20 px-4 sm:px-6 lg:px-8 bg-light-bg">
+      <section id="languages" className="py-20 px-4 sm:px-6 lg:px-8 light-bg-gradient">
         <motion.div
           className="max-w-4xl mx-auto"
           {...fadeInUp}
@@ -468,7 +473,7 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="py-8 px-4 sm:px-6 lg:px-8 bg-light-bg border-t border-gray-200">
+      <footer className="py-8 px-4 sm:px-6 lg:px-8 light-bg-gradient border-t border-gray-200">
         <div className="max-w-4xl mx-auto text-center text-secondary-text text-sm">
           <p>© {new Date().getFullYear()} Murenzi Dan. All rights reserved.</p>
         </div>
